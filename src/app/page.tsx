@@ -65,7 +65,7 @@ export default function LandingPage() {
           handle: "@smiller_ceo",
           testimonial: "Aura transformed our brand presence completely. Truly a premium experience.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/top-view-boards-mdf-material_23-2149418517.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/top-view-boards-mdf-material_23-2149418517.jpg?_wi=1",
           imageAlt: "luxurious dark abstract background",
         },
         {
@@ -81,7 +81,7 @@ export default function LandingPage() {
           handle: "@erossi_creative",
           testimonial: "Sophisticated designs and data-driven insights. Exactly what we needed.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/joyful-business-woman-with-coffee-cup_23-2148095746.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/joyful-business-woman-with-coffee-cup_23-2148095746.jpg?_wi=1",
           imageAlt: "luxurious dark abstract background",
         },
         {
@@ -89,7 +89,7 @@ export default function LandingPage() {
           handle: "@msterling_inc",
           testimonial: "Working with Aura felt like having an extension of our internal team.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/portrait-smiling-blonde-businesswoman-formal-dressed-standing-with-crossed-arms-isolated-dark-textured-background_613910-18164.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/portrait-smiling-blonde-businesswoman-formal-dressed-standing-with-crossed-arms-isolated-dark-textured-background_613910-18164.jpg?_wi=1",
           imageAlt: "luxurious dark abstract background",
         },
         {
@@ -97,11 +97,11 @@ export default function LandingPage() {
           handle: "@cdupont_brand",
           testimonial: "Luxury meets strategy. Their team knows the premium space perfectly.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/woman-taking-photos-handsome-man_23-2148532556.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/woman-taking-photos-handsome-man_23-2148532556.jpg?_wi=1",
           imageAlt: "luxurious dark abstract background",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/top-view-boards-mdf-material_23-2149418517.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/top-view-boards-mdf-material_23-2149418517.jpg?_wi=2"
       imageAlt="luxurious dark abstract background"
       mediaAnimation="slide-up"
       avatars={[
@@ -286,7 +286,7 @@ export default function LandingPage() {
           role: "CEO",
           company: "LuxBrand",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/joyful-business-woman-with-coffee-cup_23-2148095746.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/joyful-business-woman-with-coffee-cup_23-2148095746.jpg?_wi=2",
         },
         {
           id: "2",
@@ -294,7 +294,7 @@ export default function LandingPage() {
           role: "CTO",
           company: "Innovate",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/portrait-smiling-blonde-businesswoman-formal-dressed-standing-with-crossed-arms-isolated-dark-textured-background_613910-18164.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/portrait-smiling-blonde-businesswoman-formal-dressed-standing-with-crossed-arms-isolated-dark-textured-background_613910-18164.jpg?_wi=2",
         },
         {
           id: "3",
@@ -302,7 +302,7 @@ export default function LandingPage() {
           role: "Marketing",
           company: "GrowthCo",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/woman-taking-photos-handsome-man_23-2148532556.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/woman-taking-photos-handsome-man_23-2148532556.jpg?_wi=2",
         },
         {
           id: "4",
